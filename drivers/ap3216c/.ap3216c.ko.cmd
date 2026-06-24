@@ -1,0 +1,1 @@
+cmd_/home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/ap3216c/ap3216c.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/ap3216c/ap3216c.ko /home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/ap3216c/ap3216c.o /home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/ap3216c/ap3216c.mod.o

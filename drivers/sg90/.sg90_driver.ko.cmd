@@ -1,0 +1,1 @@
+cmd_/home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/sg90/sg90_driver.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/sg90/sg90_driver.ko /home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/sg90/sg90_driver.o /home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/sg90/sg90_driver.mod.o

@@ -1,0 +1,18 @@
+QLabel#title {
+    background-color: rgb(98, 160, 234);
+}
+
+QProgressBar{
+    background: #C0C0C0;
+    height:30;
+    text-align:center;
+    color:rgb(255,0,255);
+    font:20px;
+}
+QProgressBar::chunk{
+    border-radius:5px;
+    border:1px solid black;
+    background-color:skyblue;
+    width:6px;
+    margin:1px;
+}

@@ -1,0 +1,1 @@
+cmd_/home/book/Desktop/smart_home-main/drivers/dht11/dht11.ko := arm-buildroot-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/Desktop/smart_home-main/drivers/dht11/dht11.ko /home/book/Desktop/smart_home-main/drivers/dht11/dht11.o /home/book/Desktop/smart_home-main/drivers/dht11/dht11.mod.o ;  true

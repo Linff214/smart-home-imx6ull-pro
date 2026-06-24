@@ -1,0 +1,1 @@
+cmd_/home/book/Desktop/smart_home-main/drivers/sr501/sr501.ko := arm-buildroot-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/Desktop/smart_home-main/drivers/sr501/sr501.ko /home/book/Desktop/smart_home-main/drivers/sr501/sr501.o /home/book/Desktop/smart_home-main/drivers/sr501/sr501.mod.o ;  true

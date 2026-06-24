@@ -1,0 +1,1 @@
+cmd_/home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/beep/miscbeep.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/beep/miscbeep.ko /home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/beep/miscbeep.o /home/wch/linux/IMX6ULL/Project/Smart_Home/drivers/beep/miscbeep.mod.o

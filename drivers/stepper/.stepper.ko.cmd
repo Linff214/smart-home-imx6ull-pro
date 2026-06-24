@@ -1,0 +1,1 @@
+cmd_/home/book/Desktop/smart_home-main/drivers/stepper/stepper.ko := arm-buildroot-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/Desktop/smart_home-main/drivers/stepper/stepper.ko /home/book/Desktop/smart_home-main/drivers/stepper/stepper.o /home/book/Desktop/smart_home-main/drivers/stepper/stepper.mod.o ;  true

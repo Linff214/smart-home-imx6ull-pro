@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/home/wch/linux/IMX6ULL/linux/nxp_linux_add_alpha/include/", 
+                "/home/wch/linux/IMX6ULL/linux/nxp_linux_add_alpha/arch/arm/include/", 
+                "/home/wch/linux/IMX6ULL/linux/nxp_linux_add_alpha/arch/arm/include/generated/",
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/clang",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "clang-x64"
+        }
+    ],
+    "version": 4
+}

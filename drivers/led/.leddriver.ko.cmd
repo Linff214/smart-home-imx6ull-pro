@@ -1,0 +1,1 @@
+cmd_/home/book/Desktop/smart_home-main/drivers/led/leddriver.ko := arm-buildroot-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/Desktop/smart_home-main/drivers/led/leddriver.ko /home/book/Desktop/smart_home-main/drivers/led/leddriver.o /home/book/Desktop/smart_home-main/drivers/led/leddriver.mod.o ;  true
