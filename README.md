@@ -822,124 +822,8 @@ insmod /lib/modules/$(uname -r)/stepper.ko
 depmod -a
 ```
 
-### 16.2 步进电机程序正常但电机不转
 
-如果：
-
-```sh
-time ./stepperAPP /dev/stepper 90
-```
-
-运行耗时与理论步进时间接近，且返回值为 0，通常说明应用程序和驱动调用链正常。
-
-此时应重点检查：
-
-* 设备树 GPIO 是否与实际排针一致；
-* pinctrl 是否配置正确；
-* 原 SPI 节点是否禁用；
-* 电机驱动板是否供电；
-* 开发板和外部电源是否共地；
-* IN1～IN4 顺序是否正确；
-* 电机驱动模块是否与电机类型匹配；
-* 当前启动的 DTB 是否由修改后的 DTS 编译得到。
-
-### 16.3 第二次发送同一角度没有动作
-
-驱动记录当前位置。
-
-例如第一次发送：
-
-```sh
-./stepperAPP 90
-```
-
-驱动认为已经到达 90°。
-
-再次发送：
-
-```sh
-./stepperAPP 90
-```
-
-目标位置和当前位置相同，因此不会再次输出步进动作。
-
-测试时应发送不同角度：
-
-```sh
-./stepperAPP 0
-./stepperAPP 90
-./stepperAPP 180
-./stepperAPP 0
-```
-
-### 16.4 ADC 节点不存在
-
-检查：
-
-```sh
-ls /sys/bus/iio/devices/
-```
-
-确认：
-
-* `&adc1` 已启用；
-* `&tsc` 已禁用；
-* 内核已启用对应 ADC/IIO 驱动；
-* 当前启动使用的是修改后的设备树。
-
----
-
-## 17. GitHub 上传注意事项
-
-以下文件不应上传：
-
-```text
-*.ko
-*.o
-*.cmd
-*.mod.c
-Module.symvers
-modules.order
-Makefile.autosave
-build/
-debug/
-release/
-*.pro.user
-mqtt_secrets.h
-```
-
-建议 `.gitignore` 至少包含：
-
-```gitignore
-# Kernel build files
-*.ko
-*.o
-*.cmd
-*.mod.c
-Module.symvers
-modules.order
-.tmp_versions/
-
-# Qt build files
-build-*/
-debug/
-release/
-*.pro.user
-*.pro.user.*
-
-# MQTT secrets
-mqtt_secrets.h
-
-# Editor and system files
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-```
-
----
-
-## 18. 参考项目
+## 17. 参考项目
 原智能家居项目:
 https://gitee.com/wcg28465/smart_home
 
@@ -953,7 +837,7 @@ MQTT Broker 可使用腾讯云物联网开发平台，具体产品、设备、�
 
 ---
 
-## 19. 项目总结
+## 18. 项目总结
 
 本项目完成了原智能家居示例向 100ASK_IMX6ULL_PRO 开发板的适配，将设备树、Linux 驱动、用户空间测试程序、Qt 界面和 MQTT 通信整合到统一系统中。
 
